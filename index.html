@@ -5,56 +5,190 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="dashboard">
-        <div class="dashboard-section dashboard-title">
-            <img class="icon dashboard-icon" alt="dashboard-icon" src="assets/collage.svg" height="20" width="20">
+    <section class="sidebar">
+        <div class="sidebar-section sidebar-title">
+            <img class="s-icon large" alt="sidebar-icon" src="assets/collage.svg" height="20" width="20">
             <p>Dashboard</p>
         </div>
-        <div class="dashboard-section home">
-            <img class="icon" alt="home-icon" src="assets/home.svg" height="20" width="20">
+        
+        <div class="sidebar-section home">
+            <img class="s-icon" alt="home-icon" src="assets/home.svg" height="20" width="20">
             <p>Home</p>
         </div>
-        <div class="dashboard-section profile">
-            <img class="icon" alt="profile-icon" src="assets/card-account-details-outline.svg" height="20" width="20">
+        <div class="sidebar-section profile">
+            <img class="s-icon" alt="profile-icon" src="assets/card-account-details-outline.svg" height="20" width="20">
             <p>Profile</p>
         </div>
-        <div class="dashboard-section messages">
-            <img class="icon" alt="messages-icon" src="assets/message-reply.svg" height="20" width="20">
+        <div class="sidebar-section messages">
+            <img class="s-icon" alt="messages-icon" src="assets/message-reply.svg" height="20" width="20">
             <p>Messages</p>
         </div>
-        <div class="dashboard-section history">
-            <img class="icon" alt="history-icon" src="assets/clock.svg" height="20" width="20">
+        <div class="sidebar-section history">
+            <img class="s-icon" alt="history-icon" src="assets/clock.svg" height="20" width="20">
             <p>History</p>
         </div>
-        <div class="dashboard-section tasks">
-            <img class="icon" alt="tasks-icon" src="assets/note-multiple.svg" height="20" width="20">
+        <div class="sidebar-section tasks">
+            <img class="s-icon" alt="tasks-icon" src="assets/note-multiple.svg" height="20" width="20">
             <p>Tasks</p>
         </div>
-        <div class="dashboard-section communities">
-            <img class="icon communities-icon" alt="communities-icon" src="assets/account-group.svg" height="20" width="20">
+        <div class="sidebar-section communities">
+            <img class="s-icon communities-icon" alt="communities-icon" src="assets/account-group.svg" height="20" width="20">
             <p>Communities</p>
         </div>
-        <div class="dashboard-section settings">
-            <img class="icon" alt="settings-icon" src="assets/cog.svg" height="20" width="20">
+        <div class="empty-row-two"></div>
+        <div class="sidebar-section settings">
+            <img class="s-icon" alt="settings-icon" src="assets/cog.svg" height="20" width="20">
             <p>Settings</p>
         </div>
-        <div class="dashboard-section support">
-            <img class="icon" alt="support-icon" src="assets/help-box.svg" height="20" width="20">
+        <div class="sidebar-section support">
+            <img class="s-icon" alt="support-icon" src="assets/help-box.svg" height="20" width="20">
             <p>Support</p>
         </div>
-        <div class="dashboard-section Privacy">
-            <img class="icon" alt="privacy-icon" src="assets/shield-check.svg" height="20" width="20">
+        <div class="sidebar-section Privacy">
+            <img class="s-icon" alt="privacy-icon" src="assets/shield-check.svg" height="20" width="20">
             <p>Privacy</p>
         </div>
-    </div>
+    </section>
 
     <header>
-        <img class="i" alt="magnifying-icon" src="assets/magnify.svg" height="20" width="20">
-        <div class="bar"></div>
+        <img class="magnifying-icon" alt="magnifying-icon" src="assets/magnify.svg" height="20" width="20">
+        <div class="search-bar"></div>
+        <img class="bell-icon" alt="bell-icon" src="assets/bell-ring.svg" height="20" width="20">
+        <img class="profile-icon" alt="profile-icon" src="assets/avatar2.png">
+        <p class="user-name">Aleksandar Gapkovski</p>
+        
+        <div class="welcome-section">
+            <img class="profile-icon-large" alt="profile-icon-large" src="assets/avatar2.png" height="20" width="20">
+            <div class="welcome-text">
+                <p>Hi there, </p>
+                <p class="welcome-bold">Aleksandar Gapkovski (@alex26)</p>
+            </div>
+        </div>
+        <div class="button new">New</div>
+        <div class="button upload">Upload</div>
+        <div class="button share">Share</div>
     </header>
+
+    <section class="main-content">
+
+        <div class="wrap">
+            <h3>Your Projects</h3>
+            <div class="project-grid">
+                <div class="project">
+                    <div class="project-text">
+                        <p class="p-title">Global Supply Chain Optimizer</p>
+                        <p class="p-text">Analyzing data to reduce carbon footprint and increase transport efficiency.</p>
+                    </div>
+                    <img class="star p-icon" alt="star-icon" src="assets/star-plus-outline.svg">
+                    <img class="view p-icon" alt="view-icon" src="assets/eye-plus-outline.svg">
+                    <img class="share2 p-icon" alt="share-icon" src="assets/share-variant-outline.svg">
+                </div>
+                <div class="project">
+                    <div class="project-text">
+                        <p class="p-title">Predictive Customer Insights</p>
+                        <p class="p-text">Using machine learning to forecast consumer behavior and loyalty.</p>
+                    </div>
+                    <img class="star p-icon" alt="star-icon" src="assets/star-plus-outline.svg">
+                    <img class="view p-icon" alt="view-icon" src="assets/eye-plus-outline.svg">
+                    <img class="share2 p-icon" alt="share-icon" src="assets/share-variant-outline.svg">
+                </div>
+                <div class="project">
+                    <div class="project-text">
+                        <p class="p-title">Real-time Fraud Detection</p>
+                        <p class="p-text">Utilizing advanced algorithms to prevent financial crimes.</p>
+                    </div>
+                    <img class="star p-icon" alt="star-icon" src="assets/star-plus-outline.svg">
+                    <img class="view p-icon" alt="view-icon" src="assets/eye-plus-outline.svg">
+                    <img class="share2 p-icon" alt="share-icon" src="assets/share-variant-outline.svg">
+                </div>
+                <div class="project">
+                    <div class="project-text">
+                        <p class="p-title">Decentralized Web Protocol</p>
+                        <p class="p-text">Researching and building next-gen distributed networking solutions.</p>
+                    </div>
+                    <img class="star p-icon" alt="star-icon" src="assets/star-plus-outline.svg">
+                    <img class="view p-icon" alt="view-icon" src="assets/eye-plus-outline.svg">
+                    <img class="share2 p-icon" alt="share-icon" src="assets/share-variant-outline.svg">
+                </div>
+                <div class="project">
+                    <div class="project-text">
+                        <p class="p-title">AI Clinical Assistant</p>
+                        <p class="p-text">Streamlining patient data analysis to assist in medical diagnoses.</p>
+                    </div>
+                    <img class="star p-icon" alt="star-icon" src="assets/star-plus-outline.svg">
+                    <img class="view p-icon" alt="view-icon" src="assets/eye-plus-outline.svg">
+                    <img class="share2 p-icon" alt="share-icon" src="assets/share-variant-outline.svg">
+                </div>
+                <div class="project">
+                    <div class="project-text">
+                        <p class="p-title">Robotic Process Automation</p>
+                        <p class="p-text">Automating tedious backend business processes.</p>
+                    </div>
+                    <img class="star p-icon" alt="star-icon" src="assets/star-plus-outline.svg">
+                    <img class="view p-icon" alt="view-icon" src="assets/eye-plus-outline.svg">
+                    <img class="share2 p-icon" alt="share-icon" src="assets/share-variant-outline.svg">
+                </div>
+            </div>
+        </div>
+        
+        <div class="wrap2">
+            <h3>Announcements</h3>
+            <div class="announcemenetns">
+                <div>
+                    
+                    <p class="a-title">Q3 Infrastructure Upgrade</p>
+                    <p class="a-text">We are migrating to a new high-performance server cluster this weekend. Expect a brief period of read-only access on Sunday...</p>
+                    <hr>
+                </div>
+                <div>
+                    
+                    <p class="a-title">New API Documentation</p>
+                    <p class="a-text">The v2.4 developer docs are now live, featuring updated endpoints for the machine learning modules and better error handling...</p>
+                    <hr>
+                </div>
+                <div>
+                    
+                    <p class="a-title">Global Security Audit</p>
+                    <p class="a-text">Our annual security review has concluded with zero critical vulnerabilities found. A summary report is available for all project leads...</p>
+                </div>
+            </div>
+
+            <h3>Trending</h3>
+            <div class="trending">
+                <div class="trending-person">
+                    <img class="avatar-trending" alt="avatar-trending" src="assets/avatar-t.png" height="40" width="40">
+                    <div class="t-paragraphs">
+                        <p class="t-title">@maria_s</p>
+                        <p class="t-text">Chief Algorithm Officer</p>
+                    </div>
+                </div>
+                <div class="trending-person">
+                    <img class="avatar-trending" alt="avatar-trending" src="assets/avatar-t(2).png" height="40" width="40">
+                    <div class="t-paragraphs">
+                        <p class="t-title">@alex.g</p>
+                        <p class="t-text">Lead AI Researcher</p>
+                    </div>
+                </div>
+                <div class="trending-person">
+                    <img class="avatar-trending" alt="avatar-trending" src="assets/avatar-t(3).png" height="40" width="40">
+                    <div class="t-paragraphs">
+                        <p class="t-title">@sarah.k</p>
+                        <p class="t-text">Blockchain Architect</p>
+                    </div>
+                </div>
+                <div class="trending-person">
+                    <img class="avatar-trending" alt="avatar-trending" src="assets/avatar-t(4).png" height="40" width="40">
+                    <div class="t-paragraphs">
+                        <p class="t-title">@david_dev</p>
+                        <p class="t-text">Senior UI Engineer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
 </body>
 </html>
